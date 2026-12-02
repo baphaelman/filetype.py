@@ -1,4 +1,18 @@
 
+v1.3.0 / unreleased
+===================
+
+  * feat: detect JPEG XL, DDS, QOI, animated AVIF, LZMA-compressed SWF and WPS Office documents
+  * feat: detect BigTIFF images (#223, #224)
+  * feat: detect more legacy Word (CDFV2) documents
+  * fix: 3gp, mp3 and JPEG XL (ISOBMFF) detection
+  * fix: DICOM files whose preamble holds a TIFF header were detected as TIFF (#198, #207)
+  * fix: FLAC files with a small ID3v2 tag were detected as MP3 (#121, #208)
+  * fix: non-seekable streams raised an error instead of being read (#213)
+  * refactor: remove the duplicate archive DICOM matcher, which never matched (#225, #226)
+  * cli: improved command-line output
+  * chore: test on Python 3.10 to 3.13, Dependabot for GitHub Actions
+
 v1.2.0 / 2022-11-02
 ===================
 
